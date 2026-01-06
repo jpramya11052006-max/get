@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      display: flex;
+      width: 400px;
+      background: #161b22;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #30363d;
+    }
+
+    input {
+      flex: 1;
+      padding: 12px;
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 16px;
+      outline: none;
+    }
+
+    button {
+      background: #238636;
+      border: none;
+      color: white;
+      padding: 0 16px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #2ea043;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="https://getform.io/f/bmdjyeea" method="POST">
+    <input 
+      type="text" 
+      name="search_query" 
+      placeholder="Search GitHub..." 
+      required
+    >
+    <button type="submit">Search</button>
+  </form>
+
+</body>
+</html>
